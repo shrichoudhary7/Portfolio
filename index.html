@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shrishant Choudhary — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Shrishant Choudhary — First-year B.Tech CSE (AI) student at Newton School of Technology, Pune. Features open-source contributions to S&AI, LLM telemetry tools, and in-browser Transformer experiments.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <!-- Inter font & JetBrains Mono for code references -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#about" class="nav-brand" aria-label="Home">
+        <span class="brand-name">Shrishant Choudhary</span>
+        <span class="brand-handle">@shrichoudhary7</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contributions" class="nav-link">Open Source</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-content">
+
+    <!-- 1. ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="section-container">
+        <div class="hero-intro">
+          <div class="badge-pill">B.Tech CSE (AI) • Class of 2030</div>
+          <h1 class="hero-title">Shrishant Choudhary</h1>
+          <p class="hero-subtitle">First-year Computer Science & AI student at Newton School of Technology, Pune.</p>
+        </div>
+
+        <div class="about-card">
+          <p class="about-text">
+            I am a first-year undergraduate pursuing my B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence at Newton School of Technology, Pune (graduating in 2030).
+          </p>
+          <p class="about-text">
+            Technically, I focus on core computer science fundamentals, Python programming, web engineering, and understanding how language models work under the hood. I enjoy breaking down algorithms, analyzing token-level model behavior, and contributing clean, well-tested code to open-source projects.
+          </p>
+          <p class="about-text">
+            I am actively looking for software engineering and AI developer internships where I can contribute to real codebases, build reliable software, and learn alongside experienced engineering teams.
+          </p>
+          <div class="hero-links">
+            <a href="https://github.com/shrichoudhary7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub (@shrichoudhary7)
+            </a>
+            <a href="https://www.linkedin.com/in/shrishant-choudhary-07299b227" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:shri.prep.cs@gmail.com" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="section-container">
+        <h2 class="section-heading">Skills</h2>
+        <p class="section-subtext">
+          Every skill listed below connects directly to a verified project or open-source pull request on this site.
+        </p>
+
+        <div class="skills-grid">
+          <!-- Languages -->
+          <div class="skill-category-card">
+            <h3 class="skill-category-title">Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Python</span>
+                <a href="#contributions" class="skill-evidence-link" title="Used across all 10 S&AI exercism-python contributions">Proof: S&AI PRs (#101–#110) &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">JavaScript (ES6+)</span>
+                <a href="#project-groq" class="skill-evidence-link" title="Used in Groq Playground Lab & Perplexity Explorer">Proof: Groq Lab & Perplexity &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">HTML5 & CSS3</span>
+                <a href="#project-perplexity" class="skill-evidence-link" title="Used in interactive client UI development">Proof: Interactive Web UIs &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">SQL</span>
+                <a href="#education" class="skill-evidence-link" title="Used in NST Database coursework & exercises">Proof: NST Coursework &rarr;</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Frameworks & Libraries -->
+          <div class="skill-category-card">
+            <h3 class="skill-category-title">Libraries & Frameworks</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Transformers.js & ONNX</span>
+                <a href="#project-perplexity" class="skill-evidence-link" title="Used in client-side model execution">Proof: LLM Perplexity Explorer &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Server-Sent Events (SSE) & APIs</span>
+                <a href="#project-groq" class="skill-evidence-link" title="Used for real-time token streaming">Proof: Groq Inference Lab &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Pytest</span>
+                <a href="#pr-101" class="skill-evidence-link" title="Used in S&AI test verification">Proof: S&AI Test Suites &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Jinja2 Templating</span>
+                <a href="#pr-102" class="skill-evidence-link" title="Used in resistor-color test generation">Proof: S&AI PR #102 &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Regular Expressions (re)</span>
+                <a href="#pr-107" class="skill-evidence-link" title="Used in run-length encoding decoder">Proof: S&AI PR #107 &rarr;</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tools & Practices -->
+          <div class="skill-category-card">
+            <h3 class="skill-category-title">Tools & Engineering Practices</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Git & GitHub Workflows</span>
+                <a href="https://github.com/shrichoudhary7" target="_blank" rel="noopener noreferrer" class="skill-evidence-link" title="Used in daily version control and pull requests">Proof: @shrichoudhary7 Repos &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Mutation Testing</span>
+                <a href="#pr-103" class="skill-evidence-link" title="Used to catch subtle test omissions">Proof: S&AI PR #103 &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Complexity & Scaling Analysis</span>
+                <a href="#pr-105" class="skill-evidence-link" title="Used in cipher algorithmic analysis">Proof: S&AI PR #105 &rarr;</a>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Test Isolation & Fixtures</span>
+                <a href="#pr-109" class="skill-evidence-link" title="Used to isolate runner execution">Proof: S&AI PR #109 &rarr;</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. S&AI OPEN-SOURCE CONTRIBUTIONS SECTION -->
+    <section class="section contributions-section" id="contributions">
+      <div class="section-container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-heading">S&AI Open-Source Contributions</h2>
+            <p class="section-subtext">
+              Ten pull requests submitted and verified on the official S&AI Python track repository.
+            </p>
+          </div>
+          <div class="repo-badge-box">
+            <span class="repo-badge-label">Repository:</span>
+            <a href="https://github.com/S-AI-Projects/exercism-python" target="_blank" rel="noopener noreferrer" class="repo-badge-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              S-AI-Projects / exercism-python
+            </a>
+          </div>
+        </div>
+
+        <div class="pr-list">
+          <!-- PR #101 -->
+          <article class="pr-card" id="pr-101">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T051</span>
+                <span class="pr-num-badge">PR #101</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/101" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Explain canonical-case decisions for leap [exercises/practice/leap]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Added explanatory comment keys to <code>exercises/practice/leap/.meta/tests.toml</code> for UUIDs <code>6466b30d</code>, <code>ac227e82</code>, and <code>4fe9b84c</code>, and created documentation in <code>docs/maintenance/leap.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Clarifies why certain canonical test cases are included or excluded based on Python's modulo behavior (<code>% 4</code>, <code>% 100</code>, <code>% 400</code>), making maintenance and coverage criteria transparent for learners.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #102 -->
+          <article class="pr-card" id="pr-102">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T052</span>
+                <span class="pr-num-badge">PR #102</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/102" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Make the resistor-color test-generation path reproducible [exercises/practice/resistor-color]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Authored <code>tools/course_checks/r36-t052.py</code> and maintenance documentation in <code>docs/maintenance/resistor-color.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Verifies and documents the deterministic test generation pipeline from canonical JSON data through Jinja2 templates, ensuring regenerated tests match problem specs without environment drift.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #103 -->
+          <article class="pr-card" id="pr-103">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T053</span>
+                <span class="pr-num-badge">PR #103</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/103" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Find a test that distinguishes a wrong react implementation [exercises/practice/react]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Added mutation testing analysis in <code>docs/maintenance/react.md</code> and debug guidance in <code>exercises/practice/react/.docs/hints.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Proves test suite robustness by deliberately injecting a mutation into <code>Cell</code> and identifying the exact test case that catches the flaw, guiding learners away from incorrect reactivity implementations.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #104 -->
+          <article class="pr-card" id="pr-104">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T054</span>
+                <span class="pr-num-badge">PR #104</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/104" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Clarify is_armstrong_number in the armstrong-numbers reference [exercises/practice/armstrong-numbers]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Refactored the reference implementation in <code>exercises/practice/armstrong-numbers/.meta/example.py</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Improves algorithmic clarity and variable naming in the digit-power summation while strictly maintaining the public function contract and type expectations.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #105 -->
+          <article class="pr-card" id="pr-105">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T055</span>
+                <span class="pr-num-badge">PR #105</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/105" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Measure the scaling of the atbash-cipher reference [exercises/practice/atbash-cipher]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Added complexity analysis and scaling measurements to <code>docs/maintenance/atbash-cipher.md</code> and benchmark comments in <code>.meta/example.py</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Mathematically proves that the character substitution dictionary in <code>base_trans</code> scales in linear time <em>O(n)</em>, confirming zero non-linear bottlenecks during encryption.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #106 -->
+          <article class="pr-card" id="pr-106">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T056</span>
+                <span class="pr-num-badge">PR #106</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/106" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Explain two approaches to proverb in Python [exercises/practice/proverb]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Authored approach documentation in <code>exercises/practice/proverb/.docs/hints.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Compares idiomatic <code>zip()</code> pairing against manual loop indexing, teaching students memory consumption and readability trade-offs when assembling rhyming chains.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #107 -->
+          <article class="pr-card" id="pr-107">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T057</span>
+                <span class="pr-num-badge">PR #107</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/107" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Add Python-specific guidance for run-length-encoding [exercises/practice/run-length-encoding]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Added detailed regex replacement instructions and edge-case warnings in <code>exercises/practice/run-length-encoding/.docs/hints.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Prevents common bugs when parsing multi-digit runs (e.g., <code>12W</code> being misread as separate digits) by demonstrating clean regex replacement functions.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #108 -->
+          <article class="pr-card" id="pr-108">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T058</span>
+                <span class="pr-num-badge">PR #108</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/108" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Map the maintained files for change [exercises/practice/change]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Created file mapping specification in <code>docs/maintenance/change.md</code> and validator script in <code>tools/course_checks/r36-t058.py</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Establishes path-safety contracts distinguishing generator-managed files from manually maintained track files, preventing automatic synchronizations from overwriting Python-specific customizations.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #109 -->
+          <article class="pr-card" id="pr-109">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T059</span>
+                <span class="pr-num-badge">PR #109</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/109" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Run say without altering its learner files [exercises/practice/say]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Implemented an isolated test runner in <code>tools/course_checks/r36-t059.py</code> and documentation in <code>docs/maintenance/say.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Guarantees reference implementation verification runs in a temporary execution harness without modifying starter stubs, protecting fresh learner checkouts from dirty git working trees.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR #110 -->
+          <article class="pr-card" id="pr-110">
+            <div class="pr-card-header">
+              <div class="pr-tag-group">
+                <span class="task-id-badge">R36-T060</span>
+                <span class="pr-num-badge">PR #110</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/exercism-python/pull/110" target="_blank" rel="noopener noreferrer" class="pr-link">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="pr-title">Explain the subtle contract cases in rail-fence-cipher [exercises/practice/rail-fence-cipher]</h3>
+            <div class="pr-body-grid">
+              <div class="pr-col">
+                <span class="col-label">What Changed:</span>
+                <p>Authored boundary condition tables in <code>exercises/practice/rail-fence-cipher/.docs/hints.md</code> and specification in <code>docs/maintenance/rail-fence-cipher.md</code>.</p>
+              </div>
+              <div class="pr-col">
+                <span class="col-label">Technical Reasoning & Impact:</span>
+                <p>Documents edge cases where rail count is less than 2 or exceeds message length, preventing index modulo errors and giving learners clear expectations for boundary inputs.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="section-container">
+        <h2 class="section-heading">Featured Projects</h2>
+        <p class="section-subtext">
+          Independent software engineering projects with complete source code and detailed documentation.
+        </p>
+
+        <div class="projects-grid">
+          <!-- Project 1: Groq Inference & Prompt Lab -->
+          <article class="project-card" id="project-groq">
+            <div class="project-card-top">
+              <span class="project-tag">LLM Telemetry & Tooling</span>
+              <div class="project-links-row">
+                <a href="https://github.com/shrichoudhary7/groq-playground-lab" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  Source Code &rarr;
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-name">Groq Inference & Prompt Lab</h3>
+            <p class="project-tagline">Interactive streaming LLM experimentation playground, real-time prompt heuristics, and latency telemetry.</p>
+
+            <div class="project-details">
+              <div class="detail-block">
+                <span class="detail-label">Problem:</span>
+                <p>Developers experimenting with prompt engineering often lack real-time feedback on prompt patterns (zero-shot, few-shot, chain-of-thought) and granular streaming latency metrics (TTFT, tokens per second, and token budget accounting).</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">Solution & Architecture:</span>
+                <p>A single-file, zero-dependency client application built with Vanilla JavaScript and Server-Sent Events (SSE). It streams responses directly from Groq LPUs, dynamically queries active models, analyzes prompt heuristics client-side, and tracks millisecond-level telemetry.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">My Contribution:</span>
+                <p>Designed and built the full client architecture, implemented the SSE streaming engine, created the client-side prompt pattern analyzer, and structured the rate-limit telemetry monitors.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">Tech Stack:</span>
+                <div class="tech-pills">
+                  <span class="tech-pill">Vanilla JavaScript (ES6+)</span>
+                  <span class="tech-pill">Server-Sent Events (SSE)</span>
+                  <span class="tech-pill">Groq REST API</span>
+                  <span class="tech-pill">HTML5 & CSS3</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: LLM Perplexity Explorer -->
+          <article class="project-card" id="project-perplexity">
+            <div class="project-card-top">
+              <span class="project-tag">Neural Models & Math</span>
+              <div class="project-links-row">
+                <a href="https://github.com/shrichoudhary7/LLM-Perplexity-Explorer" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  Source Code &rarr;
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-name">LLM Perplexity Explorer</h3>
+            <p class="project-tagline">Client-side neural language model laboratory exploring perplexity, surprisal, and token probability distributions.</p>
+
+            <div class="project-details">
+              <div class="detail-block">
+                <span class="detail-label">Problem:</span>
+                <p>Perplexity is the standard evaluation metric for language models, but its mathematical calculation (cross-entropy, log-probabilities, geometric branching factor) is often difficult for students to visualize and understand.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">Solution & Architecture:</span>
+                <p>An interactive browser laboratory running an 8-bit quantized DistilGPT-2 model entirely in-browser via Transformers.js and ONNX Runtime Web. It implements numerically stable log-softmax probability calculations, surfaces token surprisal, and computes perplexity step-by-step with zero backend servers.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">My Contribution:</span>
+                <p>Integrated the in-browser ONNX model inference pipeline, wrote the stable max-subtracted softmax implementation, engineered token boundary formatting, and built the multi-step mathematical calculation display.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">Tech Stack:</span>
+                <div class="tech-pills">
+                  <span class="tech-pill">Transformers.js</span>
+                  <span class="tech-pill">ONNX Runtime Web (Wasm)</span>
+                  <span class="tech-pill">Vanilla JavaScript</span>
+                  <span class="tech-pill">HTML5 & CSS3</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & ACHIEVEMENTS SECTION -->
+    <section class="section education-section" id="education">
+      <div class="section-container">
+        <h2 class="section-heading">Education & Academic Milestones</h2>
+        <p class="section-subtext">Formal degree program, current academic standing, and practical engineering milestones.</p>
+
+        <div class="education-card">
+          <div class="education-card-header">
+            <div>
+              <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Computer Science & Engineering</h3>
+              <p class="edu-spec">Specialization in Artificial Intelligence & Machine Learning</p>
+              <p class="edu-institution">Newton School of Technology, Pune</p>
+            </div>
+            <div class="edu-badge-col">
+              <span class="edu-year-badge">First Year Undergraduate</span>
+              <span class="edu-grad-date">Expected Graduation: 2030</span>
+            </div>
+          </div>
+
+          <div class="edu-content-block">
+            <h4 class="block-title">Current Academic & Technical Focus:</h4>
+            <ul class="academic-focus-list">
+              <li><strong>Core Computer Science:</strong> Data structures, algorithmic thinking, programming methodologies, and software design principles.</li>
+              <li><strong>Mathematics for Computing:</strong> Discrete mathematics, linear algebra, and probability foundations for artificial intelligence.</li>
+              <li><strong>Applied Systems & AI:</strong> Practical Python development, understanding neural model architectures, and client-server web protocols.</li>
+            </ul>
+          </div>
+
+          <div class="edu-milestones-block">
+            <h4 class="block-title">Verified Practical Milestones:</h4>
+            <div class="milestone-entry">
+              <div class="milestone-icon">&check;</div>
+              <div class="milestone-details">
+                <span class="milestone-title">10 Production-Grade Open-Source Pull Requests</span>
+                <span class="milestone-desc">Contributed across 10 distinct technical tasks to <a href="https://github.com/S-AI-Projects/exercism-python" target="_blank" rel="noopener noreferrer">S-AI-Projects/exercism-python</a>, verified with automated test suites, mutation tests, and deterministic test generators.</span>
+              </div>
+            </div>
+            <div class="milestone-entry">
+              <div class="milestone-icon">&check;</div>
+              <div class="milestone-details">
+                <span class="milestone-title">Independent Research & Educational Tooling</span>
+                <span class="milestone-desc">Engineered interactive exploratory tools (<a href="#project-groq">Groq Inference Lab</a> and <a href="#project-perplexity">Perplexity Explorer</a>) to break down AI inference latency and token surprisal for students.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+        <h2 class="section-heading">Contact</h2>
+        <p class="section-subtext">Feel free to reach out for internship opportunities, technical discussions, or project collaborations.</p>
+
+        <div class="contact-card">
+          <div class="contact-methods">
+            <a href="mailto:shri.prep.cs@gmail.com" class="contact-method-item">
+              <div class="method-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Email</span>
+                <span class="method-val">shri.prep.cs@gmail.com</span>
+              </div>
+              <span class="method-action">Send Email &rarr;</span>
+            </a>
+
+            <a href="https://github.com/shrichoudhary7" target="_blank" rel="noopener noreferrer" class="contact-method-item">
+              <div class="method-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">GitHub</span>
+                <span class="method-val">github.com/shrichoudhary7</span>
+              </div>
+              <span class="method-action">Visit Profile &rarr;</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/shrishant-choudhary-07299b227" target="_blank" rel="noopener noreferrer" class="contact-method-item">
+              <div class="method-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">LinkedIn</span>
+                <span class="method-val">linkedin.com/in/shrishant-choudhary-07299b227</span>
+              </div>
+              <span class="method-action">Connect &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Shrishant Choudhary • Newton School of Technology, Pune.
+      </p>
+      <a href="#about" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
